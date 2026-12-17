@@ -12,16 +12,45 @@ See and manage your Claude Code agents as people in a pixel office. It runs on y
 - **Review changes:** what each agent added or removed
 - **Skills:** see, write, upload and collect skills
 
-## Set up (Windows)
+## How to start (Windows)
 
-You need [Node.js](https://nodejs.org) 20 or newer, and Claude Code already signed in.
+### Before you begin
 
-1. Download or clone this project into a folder you will keep.
-2. Close Pixel Agents and VS Code if they are open.
-3. Double-click `Install.cmd`.
-4. Double-click `Start Control Center.cmd`. The page opens at http://127.0.0.1:4777.
+- Install [Node.js](https://nodejs.org) 20 or newer (choose the LTS version).
+- Install Claude Code, sign in with your own account, and use it at least once in your project folder. The office lists only projects where you have already used Claude Code.
 
-If the page says "Not connected", wait a few seconds and refresh. Closing the black window stops the page, and also stops agents you started inside the live office.
+### Install (once)
+
+1. On this project's page, choose the branch you want: `master` for the original office, or `peijing/luxury-office` for the large one.
+2. Open the **Code** menu and download the ZIP, then extract it into a folder you will keep, such as `Documents`. You can also clone it with Git.
+3. Close VS Code if it is open.
+4. Double-click `Install.cmd` and wait for **Done**. It downloads about 42 MB.
+
+### Open it (every time)
+
+Double-click `Start Control Center.cmd`. Your browser opens http://127.0.0.1:4777. If it says the page cannot be reached, wait a few seconds and refresh.
+
+Keep the black window open while you work. Closing it stops the page, and also stops agents you started inside the live office.
+
+### Start your first agent
+
+1. Click **New task**, write what you want done, choose a project and click **Save task**.
+2. Open **Tasks** and start the agent from your card. Claude Code opens in a new window.
+3. Watch it in **Overview**. If it needs an answer, it appears under **Needs you**.
+4. When it finishes, the card moves to **Review**. Check the changes, then mark it done.
+
+Agents use your own Claude plan or account, so normal usage limits and costs apply.
+
+### If something goes wrong
+
+| Problem | What to do |
+|---|---|
+| "node is not recognized" | Install Node.js, then restart your PC. |
+| Windows warns about the `.cmd` file | Files from the internet trigger this. Ask your IT team if you are not sure. |
+| The download fails in `Install.cmd` | Check your internet or company proxy, then run it again. |
+| The page opens but shows no agents | Start Claude Code in any project, then wait a few seconds. |
+| "Already running" | It is open already. Go to http://127.0.0.1:4777. |
+| You want your old office layout back | In `.pixel-agents` in your user folder, rename `layout.json.backup-...` to `layout.json`. |
 
 ## Offices
 
