@@ -1,0 +1,14 @@
+{
+  "id": "LX_RECEPTION",
+  "name": "Reception Desk",
+  "category": "desks",
+  "type": "asset",
+  "file": "LX_RECEPTION.png",
+  "canPlaceOnWalls": false,
+  "canPlaceOnSurfaces": false,
+  "backgroundTiles": 1,
+  "width": 64,
+  "height": 32,
+  "footprintW": 4,
+  "footprintH": 2
+}

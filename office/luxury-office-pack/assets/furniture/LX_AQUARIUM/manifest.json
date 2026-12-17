@@ -1,0 +1,14 @@
+{
+  "id": "LX_AQUARIUM",
+  "name": "Aquarium",
+  "category": "decor",
+  "type": "asset",
+  "file": "LX_AQUARIUM.png",
+  "canPlaceOnWalls": false,
+  "canPlaceOnSurfaces": false,
+  "backgroundTiles": 1,
+  "width": 48,
+  "height": 32,
+  "footprintW": 3,
+  "footprintH": 2
+}

@@ -1,0 +1,14 @@
+{
+  "id": "LX_VENDING",
+  "name": "Vending Machine",
+  "category": "storage",
+  "type": "asset",
+  "file": "LX_VENDING.png",
+  "canPlaceOnWalls": false,
+  "canPlaceOnSurfaces": false,
+  "backgroundTiles": 2,
+  "width": 32,
+  "height": 48,
+  "footprintW": 2,
+  "footprintH": 3
+}

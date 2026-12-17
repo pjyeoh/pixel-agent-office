@@ -1,0 +1,14 @@
+{
+  "id": "LX_TV",
+  "name": "Big TV",
+  "category": "wall",
+  "type": "asset",
+  "file": "LX_TV.png",
+  "canPlaceOnWalls": true,
+  "canPlaceOnSurfaces": false,
+  "backgroundTiles": 0,
+  "width": 64,
+  "height": 32,
+  "footprintW": 4,
+  "footprintH": 2
+}

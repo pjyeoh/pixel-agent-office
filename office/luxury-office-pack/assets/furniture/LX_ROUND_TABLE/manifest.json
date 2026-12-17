@@ -1,0 +1,14 @@
+{
+  "id": "LX_ROUND_TABLE",
+  "name": "Marble Round Table",
+  "category": "desks",
+  "type": "asset",
+  "file": "LX_ROUND_TABLE.png",
+  "canPlaceOnWalls": false,
+  "canPlaceOnSurfaces": false,
+  "backgroundTiles": 0,
+  "width": 32,
+  "height": 32,
+  "footprintW": 2,
+  "footprintH": 2
+}

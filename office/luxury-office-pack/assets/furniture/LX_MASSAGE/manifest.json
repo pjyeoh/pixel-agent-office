@@ -1,0 +1,14 @@
+{
+  "id": "LX_MASSAGE",
+  "name": "Massage Table",
+  "category": "misc",
+  "type": "asset",
+  "file": "LX_MASSAGE.png",
+  "canPlaceOnWalls": false,
+  "canPlaceOnSurfaces": false,
+  "backgroundTiles": 1,
+  "width": 48,
+  "height": 32,
+  "footprintW": 3,
+  "footprintH": 2
+}

@@ -1,0 +1,14 @@
+{
+  "id": "LX_WINDOW",
+  "name": "Skyline Window",
+  "category": "wall",
+  "type": "asset",
+  "file": "LX_WINDOW.png",
+  "canPlaceOnWalls": true,
+  "canPlaceOnSurfaces": false,
+  "backgroundTiles": 0,
+  "width": 48,
+  "height": 32,
+  "footprintW": 3,
+  "footprintH": 2
+}

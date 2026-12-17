@@ -1,0 +1,14 @@
+{
+  "id": "LX_PUNCHBAG",
+  "name": "Punching Bag",
+  "category": "misc",
+  "type": "asset",
+  "file": "LX_PUNCHBAG.png",
+  "canPlaceOnWalls": false,
+  "canPlaceOnSurfaces": false,
+  "backgroundTiles": 2,
+  "width": 16,
+  "height": 48,
+  "footprintW": 1,
+  "footprintH": 3
+}

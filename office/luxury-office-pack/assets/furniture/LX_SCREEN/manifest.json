@@ -1,0 +1,14 @@
+{
+  "id": "LX_SCREEN",
+  "name": "Presentation Screen",
+  "category": "wall",
+  "type": "asset",
+  "file": "LX_SCREEN.png",
+  "canPlaceOnWalls": true,
+  "canPlaceOnSurfaces": false,
+  "backgroundTiles": 0,
+  "width": 64,
+  "height": 32,
+  "footprintW": 4,
+  "footprintH": 2
+}

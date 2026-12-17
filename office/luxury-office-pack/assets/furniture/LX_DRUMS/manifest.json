@@ -1,0 +1,14 @@
+{
+  "id": "LX_DRUMS",
+  "name": "Drum Kit",
+  "category": "misc",
+  "type": "asset",
+  "file": "LX_DRUMS.png",
+  "canPlaceOnWalls": false,
+  "canPlaceOnSurfaces": false,
+  "backgroundTiles": 1,
+  "width": 48,
+  "height": 32,
+  "footprintW": 3,
+  "footprintH": 2
+}

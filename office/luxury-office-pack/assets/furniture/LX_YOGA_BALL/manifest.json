@@ -1,0 +1,14 @@
+{
+  "id": "LX_YOGA_BALL",
+  "name": "Yoga Ball",
+  "category": "decor",
+  "type": "asset",
+  "file": "LX_YOGA_BALL.png",
+  "canPlaceOnWalls": false,
+  "canPlaceOnSurfaces": false,
+  "backgroundTiles": 0,
+  "width": 16,
+  "height": 16,
+  "footprintW": 1,
+  "footprintH": 1
+}

@@ -1,0 +1,14 @@
+{
+  "id": "LX_PLAQUE_YOGA",
+  "name": "Sign: Yoga",
+  "category": "wall",
+  "type": "asset",
+  "file": "LX_PLAQUE_YOGA.png",
+  "canPlaceOnWalls": true,
+  "canPlaceOnSurfaces": false,
+  "backgroundTiles": 0,
+  "width": 48,
+  "height": 32,
+  "footprintW": 3,
+  "footprintH": 2
+}

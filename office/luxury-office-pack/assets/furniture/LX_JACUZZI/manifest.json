@@ -1,0 +1,14 @@
+{
+  "id": "LX_JACUZZI",
+  "name": "Jacuzzi",
+  "category": "misc",
+  "type": "asset",
+  "file": "LX_JACUZZI.png",
+  "canPlaceOnWalls": false,
+  "canPlaceOnSurfaces": false,
+  "backgroundTiles": 0,
+  "width": 48,
+  "height": 48,
+  "footprintW": 3,
+  "footprintH": 3
+}

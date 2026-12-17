@@ -1,0 +1,14 @@
+{
+  "id": "LX_TREADMILL",
+  "name": "Treadmill",
+  "category": "misc",
+  "type": "asset",
+  "file": "LX_TREADMILL.png",
+  "canPlaceOnWalls": false,
+  "canPlaceOnSurfaces": false,
+  "backgroundTiles": 1,
+  "width": 32,
+  "height": 32,
+  "footprintW": 2,
+  "footprintH": 2
+}

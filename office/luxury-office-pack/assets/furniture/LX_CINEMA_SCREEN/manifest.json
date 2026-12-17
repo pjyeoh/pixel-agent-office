@@ -1,0 +1,14 @@
+{
+  "id": "LX_CINEMA_SCREEN",
+  "name": "Cinema Screen",
+  "category": "wall",
+  "type": "asset",
+  "file": "LX_CINEMA_SCREEN.png",
+  "canPlaceOnWalls": true,
+  "canPlaceOnSurfaces": false,
+  "backgroundTiles": 0,
+  "width": 128,
+  "height": 32,
+  "footprintW": 8,
+  "footprintH": 2
+}

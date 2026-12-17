@@ -1,0 +1,14 @@
+{
+  "id": "LX_PIANO",
+  "name": "Piano",
+  "category": "decor",
+  "type": "asset",
+  "file": "LX_PIANO.png",
+  "canPlaceOnWalls": false,
+  "canPlaceOnSurfaces": false,
+  "backgroundTiles": 1,
+  "width": 48,
+  "height": 32,
+  "footprintW": 3,
+  "footprintH": 2
+}

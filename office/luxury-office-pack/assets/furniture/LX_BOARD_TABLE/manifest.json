@@ -1,0 +1,14 @@
+{
+  "id": "LX_BOARD_TABLE",
+  "name": "Boardroom Table",
+  "category": "desks",
+  "type": "asset",
+  "file": "LX_BOARD_TABLE.png",
+  "canPlaceOnWalls": false,
+  "canPlaceOnSurfaces": false,
+  "backgroundTiles": 1,
+  "width": 96,
+  "height": 48,
+  "footprintW": 6,
+  "footprintH": 3
+}

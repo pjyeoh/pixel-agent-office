@@ -1,0 +1,14 @@
+{
+  "id": "LX_FRIDGE",
+  "name": "Steel Fridge",
+  "category": "storage",
+  "type": "asset",
+  "file": "LX_FRIDGE.png",
+  "canPlaceOnWalls": false,
+  "canPlaceOnSurfaces": false,
+  "backgroundTiles": 2,
+  "width": 32,
+  "height": 48,
+  "footprintW": 2,
+  "footprintH": 3
+}

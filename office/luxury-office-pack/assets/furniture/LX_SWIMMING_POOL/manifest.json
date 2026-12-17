@@ -1,0 +1,14 @@
+{
+  "id": "LX_SWIMMING_POOL",
+  "name": "Swimming Pool",
+  "category": "misc",
+  "type": "asset",
+  "file": "LX_SWIMMING_POOL.png",
+  "canPlaceOnWalls": false,
+  "canPlaceOnSurfaces": false,
+  "backgroundTiles": 0,
+  "width": 224,
+  "height": 112,
+  "footprintW": 14,
+  "footprintH": 7
+}

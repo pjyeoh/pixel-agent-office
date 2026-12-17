@@ -1,0 +1,14 @@
+{
+  "id": "LX_FOOSBALL",
+  "name": "Foosball Table",
+  "category": "misc",
+  "type": "asset",
+  "file": "LX_FOOSBALL.png",
+  "canPlaceOnWalls": false,
+  "canPlaceOnSurfaces": false,
+  "backgroundTiles": 0,
+  "width": 48,
+  "height": 32,
+  "footprintW": 3,
+  "footprintH": 2
+}

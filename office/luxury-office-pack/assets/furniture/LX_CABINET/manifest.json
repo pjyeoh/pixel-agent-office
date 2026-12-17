@@ -1,0 +1,14 @@
+{
+  "id": "LX_CABINET",
+  "name": "Wall Cabinet",
+  "category": "wall",
+  "type": "asset",
+  "file": "LX_CABINET.png",
+  "canPlaceOnWalls": true,
+  "canPlaceOnSurfaces": false,
+  "backgroundTiles": 0,
+  "width": 48,
+  "height": 32,
+  "footprintW": 3,
+  "footprintH": 2
+}

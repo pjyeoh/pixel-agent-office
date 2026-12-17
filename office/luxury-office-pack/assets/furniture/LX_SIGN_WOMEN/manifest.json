@@ -1,0 +1,14 @@
+{
+  "id": "LX_SIGN_WOMEN",
+  "name": "Toilet Sign (Women)",
+  "category": "wall",
+  "type": "asset",
+  "file": "LX_SIGN_WOMEN.png",
+  "canPlaceOnWalls": true,
+  "canPlaceOnSurfaces": false,
+  "backgroundTiles": 0,
+  "width": 16,
+  "height": 32,
+  "footprintW": 1,
+  "footprintH": 2
+}

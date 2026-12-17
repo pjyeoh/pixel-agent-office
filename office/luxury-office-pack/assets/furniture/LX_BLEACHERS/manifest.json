@@ -1,0 +1,14 @@
+{
+  "id": "LX_BLEACHERS",
+  "name": "Bleachers",
+  "category": "misc",
+  "type": "asset",
+  "file": "LX_BLEACHERS.png",
+  "canPlaceOnWalls": false,
+  "canPlaceOnSurfaces": false,
+  "backgroundTiles": 1,
+  "width": 64,
+  "height": 32,
+  "footprintW": 4,
+  "footprintH": 2
+}

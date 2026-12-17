@@ -1,0 +1,14 @@
+{
+  "id": "LX_SIGN_MEN",
+  "name": "Toilet Sign (Men)",
+  "category": "wall",
+  "type": "asset",
+  "file": "LX_SIGN_MEN.png",
+  "canPlaceOnWalls": true,
+  "canPlaceOnSurfaces": false,
+  "backgroundTiles": 0,
+  "width": 16,
+  "height": 32,
+  "footprintW": 1,
+  "footprintH": 2
+}

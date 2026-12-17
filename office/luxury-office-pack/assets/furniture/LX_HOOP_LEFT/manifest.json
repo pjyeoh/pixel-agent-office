@@ -1,0 +1,14 @@
+{
+  "id": "LX_HOOP_LEFT",
+  "name": "Basketball Hoop (Left)",
+  "category": "misc",
+  "type": "asset",
+  "file": "LX_HOOP_LEFT.png",
+  "canPlaceOnWalls": false,
+  "canPlaceOnSurfaces": false,
+  "backgroundTiles": 2,
+  "width": 32,
+  "height": 48,
+  "footprintW": 2,
+  "footprintH": 3
+}

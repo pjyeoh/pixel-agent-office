@@ -1,0 +1,14 @@
+{
+  "id": "LX_NET",
+  "name": "Badminton Net",
+  "category": "misc",
+  "type": "asset",
+  "file": "LX_NET.png",
+  "canPlaceOnWalls": false,
+  "canPlaceOnSurfaces": false,
+  "backgroundTiles": 1,
+  "width": 16,
+  "height": 144,
+  "footprintW": 1,
+  "footprintH": 9
+}

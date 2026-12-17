@@ -1,0 +1,14 @@
+{
+  "id": "LX_FRUIT",
+  "name": "Fruit Bowl",
+  "category": "decor",
+  "type": "asset",
+  "file": "LX_FRUIT.png",
+  "canPlaceOnWalls": false,
+  "canPlaceOnSurfaces": true,
+  "backgroundTiles": 0,
+  "width": 16,
+  "height": 16,
+  "footprintW": 1,
+  "footprintH": 1
+}
