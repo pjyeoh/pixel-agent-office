@@ -1,0 +1,10 @@
+# Private to each person. Never commit these.
+history.json*
+data.json*
+jobs/
+removed-skills/
+standalone-token
+config.json
+.env*
+*.log
+node_modules/
